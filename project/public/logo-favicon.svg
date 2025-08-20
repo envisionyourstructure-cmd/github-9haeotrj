@@ -1,0 +1,16 @@
+<svg width="32" height="32" viewBox="0 0 50 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- On Notice Official Logo - Abstract Eye -->
+  
+  <!-- Outer eye shape - almond -->
+  <ellipse cx="25" cy="15" rx="20" ry="8" stroke="#00CED1" stroke-width="2" fill="none"/>
+  
+  <!-- Inner iris -->
+  <ellipse cx="25" cy="15" rx="8" ry="6" stroke="#00CED1" stroke-width="1.5" fill="none"/>
+  
+  <!-- Pupil -->
+  <ellipse cx="25" cy="15" rx="3" ry="4" fill="#00CED1"/>
+  
+  <!-- Eye corner accents -->
+  <path d="M5 15 L10 12 L10 18 Z" stroke="#00CED1" stroke-width="1.5" fill="none"/>
+  <path d="M45 15 L40 12 L40 18 Z" stroke="#00CED1" stroke-width="1.5" fill="none"/>
+</svg>
